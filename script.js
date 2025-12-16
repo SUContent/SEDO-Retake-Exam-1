@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 document.getElementById('apply-btn').addEventListener('click', function () {
   var c = document.getElementById('color-input').value;
   document.getElementById('box').style.backgroundColor = c;
@@ -18,4 +17,3 @@ randomBtn.addEventListener('click', () => {
   const color = `#${Math.floor(Math.random() * 0xffffff).toString(16).padStart(6,'0')}`;
   setColor(color);
 });
->>>>>>> Stashed changes
